@@ -1,0 +1,18 @@
+-- śmietnik do wszystkiego 
+-- SELECT COUNT(*)
+-- FROM information_schema.tables
+-- WHERE table_schema = 'public'
+-- AND table_type = 'BASE TABLE';
+-- SELECT column_name, data_type, is_nullable
+-- FROM information_schema.columns
+-- WHERE table_schema = 'public'
+--   AND table_name = 'oddzial'
+-- ORDER BY ordinal_position;
+-- SELECT COUNT(*)
+-- FROM information_schema.table_constraints
+-- WHERE constraint_type = 'FOREIGN KEY'
+-- AND table_schema = 'public';
+-- SELECT * FROM oddzial;
+-- SELECT * FROM kategoria;
+-- SELECT * FROM marka;
+-- SELECT * FROM typ_uszkodzenia;
