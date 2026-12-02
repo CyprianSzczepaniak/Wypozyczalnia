@@ -70,6 +70,7 @@ CREATE TABLE "klient" (
   "nr_prawa_jazdy" VARCHAR(20) UNIQUE,
   "prawo_jazdy_wazne_do" DATE,
   "email" VARCHAR(100) UNIQUE,
+  "haslo_hash" VARCHAR(255),
   "telefon" VARCHAR(20),
   "adres" VARCHAR(200),
   "data_rejestracji" TIMESTAMP DEFAULT (now())
